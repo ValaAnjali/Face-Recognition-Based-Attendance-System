@@ -67,8 +67,14 @@ AttendanceApp/
 ├── Attendance/
 │   └── <Subject>/                       # Subject-wise daily & summary attendance CSVs
 ├── UI_Image/                            # GUI icons, banners, and interface graphics
+├── diagrams/                            # System design & UML diagrams (.drawio & .png)
+│   ├── usecase.drawio
+│   ├── dfd.drawio
+│   ├── dfd2.drawio
+│   ├── class_diagram.drawio
+│   ├── squence_diagram.drawio
+│   └── activity_diagram.drawio
 ├── screenshots/                         # Application UI screenshots
-├── diagrams/                            # UML, DFD, ER & workflow diagrams
 ├── docs/                                # Project PPT & report files
 └── dist/                                # Compiled standalone .exe release folder
 ```
@@ -77,13 +83,19 @@ AttendanceApp/
 
 ## System Architecture & Diagrams
 
-### System Workflow / Architecture
-![System Architecture](diagrams/architecture.png)
-
-### Data Flow Diagram (DFD) & Use Case Diagram
-| Use Case Diagram | Data Flow Diagram (DFD) |
+| Use Case Diagram | Class Diagram |
 | :---: | :---: |
-| ![Use Case Diagram](diagrams/use_case.png) | ![Data Flow Diagram](diagrams/dfd.png) |
+| <img src="diagrams/usecase.drawio.png" width="350" alt="Use Case Diagram" /> | <img src="diagrams/class_diagram.drawio.png" width="550" alt="Class Diagram" /> |
+
+| Data Flow Diagram (Level 0) | Data Flow Diagram (Level 1) |
+| :---: | :---: |
+| <img src="diagrams/dfd.drawio.png" width="550" alt="Level 0 DFD" /> | <img src="diagrams/dfd2.drawio.png" width="450" alt="Level 1 DFD" /> |
+
+| Sequence Diagram | Activity Diagram |
+| :---: | :---: |
+| <img src="diagrams/sequence_diagram.drawio.png" width="550" alt="Sequence Diagram" /> | <img src="diagrams/activity_diagram.drawio.png" width="450" alt="Activity Diagram" /> |
+
+> *Editable source files for all diagrams are available in [`diagrams/`](diagrams/) (`.drawio` format).*
 
 ---
 
@@ -91,11 +103,11 @@ AttendanceApp/
 
 | Main Dashboard | Student Registration |
 | :---: | :---: |
-| ![Main Dashboard](screenshots/dashboard.png) | ![Student Registration](screenshots/register.png) |
+| <img src="screenshots/dashboard.png" width="450" alt="Main Dashboard" /> | <img src="screenshots/register.png" width="450" alt="Student Registration" /> |
 
 | Automated Face Recognition | Attendance Report Viewer |
 | :---: | :---: |
-| ![Face Recognition Attendance](screenshots/auto_attendance.png) | ![Attendance Report](screenshots/show_attendance.png) |
+| <img src="screenshots/auto_attendance.png" width="450" alt="Face Recognition Attendance" /> | <img src="screenshots/show_attendance.png" width="450" alt="Attendance Report" /> |
 
 ---
 
