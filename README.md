@@ -101,13 +101,21 @@ AttendanceApp/
 
 ## Screenshots
 
-| Main Dashboard | Student Registration |
+| Main User Interface | Register Student |
 | :---: | :---: |
-| <img src="screenshots/dashboard.png" width="450" alt="Main Dashboard" /> | <img src="screenshots/register.png" width="450" alt="Student Registration" /> |
+| <img src="screenshots/1.png" width="450" alt="Main Dashboard" /> | <img src="screenshots/3.png" width="450" alt="Student Registration" /> |
 
-| Automated Face Recognition | Attendance Report Viewer |
+| Capture Student Face | Train Face Model |
 | :---: | :---: |
-| <img src="screenshots/auto_attendance.png" width="450" alt="Face Recognition Attendance" /> | <img src="screenshots/show_attendance.png" width="450" alt="Attendance Report" /> |
+| <img src="screenshots/4.png" width="450" alt="Face Recognition Attendance" /> | <img src="screenshots/6.png" width="450" alt="Attendance Report" /> |
+
+| Subject Wise Attendance | Capture Attendance via Face |
+| :---: | :---: |
+| <img src="screenshots/7.png" width="450" alt="Face Recognition Attendance" /> | <img src="screenshots/8.png" width="450" alt="Attendance Report" /> |
+
+| Show Attendance Report |
+| :---: 
+| <img src="screenshots/11.png" width="450" alt="Face Recognition Attendance" /> | 
 
 ---
 
@@ -125,7 +133,7 @@ To test the software immediately on Windows without installing Python or librari
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/krunal-viradiya/AttendanceApp.git](https://github.com/krunal-viradiya/AttendanceApp.git)
+   git clone https://github.com/ValaAnjali/Face-Recognition-Based-Attendance-System.git
    cd AttendanceApp
    ```
 
@@ -182,4 +190,4 @@ pyinstaller AttendanceApp.spec
 ## Author
 
 **Krunal Viradiya**  
-- GitHub: [@krunal-viradiya](https://github.com/krunal-viradiya)
+- GitHub: [@valaanjali](https://github.com/valaanjali)
