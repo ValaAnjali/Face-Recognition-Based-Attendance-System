@@ -19,7 +19,6 @@ A desktop-based automated attendance tracking application built with Python, Ope
 - [Quick Start (Standalone Executable)](#quick-start-standalone-executable)
 - [Installation & Setup (From Source)](#installation--setup-from-source)
 - [Usage Guide](#usage-guide)
-- [Presentation & Documentation](#presentation--documentation)
 - [Author](#author)
 
 ---
@@ -187,12 +186,6 @@ pyinstaller AttendanceApp.spec
    - Use the **Manual Attendance** option to enter student attendance directly for a subject without using the camera.
 5. **View Attendance Reports:**
    - Click **View Attendance** and enter the **Subject Name** to calculate overall attendance percentages and view the consolidated table.
-
----
-
-## Presentation & Documentation
-
-- **Project Presentation (PPT):** [View / Download Presentation](docs/Attendance_Management_System.pptx)
 
 ---
 
