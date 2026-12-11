@@ -126,7 +126,7 @@ AttendanceApp/
 
 ---
 
-## Quick Start (Standalone Windows .exe)
+## Quick Start (Standalone Executable)
 
 Want to test the application immediately on Windows without installing Python, OpenCV, or any external resource folders?
 
