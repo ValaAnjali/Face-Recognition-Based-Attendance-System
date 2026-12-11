@@ -85,7 +85,7 @@ AttendanceApp/
 
 | Use Case Diagram | Class Diagram |
 | :---: | :---: |
-| <img src="diagrams/usecase.drawio.png" width="350" alt="Use Case Diagram" /> | <img src="diagrams/class_diagram.drawio.png" width="550" alt="Class Diagram" /> |
+| <img src="diagrams/usecase.drawio.png" width="405" alt="Use Case Diagram" /> | <img src="diagrams/class_diagram.drawio.png" width="550" alt="Class Diagram" /> |
 
 | Data Flow Diagram (Level 0) | Data Flow Diagram (Level 1) |
 | :---: | :---: |
