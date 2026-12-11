@@ -89,7 +89,7 @@ AttendanceApp/
 
 | Data Flow Diagram (Level 0) | Data Flow Diagram (Level 1) |
 | :---: | :---: |
-| <img src="diagrams/dfd.drawio.png" width="550" alt="Level 0 DFD" /> | <img src="diagrams/dfd2.drawio.png" width="450" alt="Level 1 DFD" /> |
+| <img src="diagrams/dfd.drawio.png" width="550" alt="Level 0 DFD" /> | <img src="diagrams/dfd_2.drawio.png" width="450" alt="Level 1 DFD" /> |
 
 | Sequence Diagram | Activity Diagram |
 | :---: | :---: |
