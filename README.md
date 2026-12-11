@@ -119,13 +119,15 @@ AttendanceApp/
 
 ---
 
-## Quick Start (Standalone Executable)
+## Quick Start (Standalone Windows .exe)
 
-To test the software immediately on Windows without installing Python or libraries:
+Want to test the application immediately on Windows without installing Python, OpenCV, or any external resource folders?
 
-1. Download the compiled executable from the **[Releases](../../releases)** section (or locate it in `dist/attendance.exe`).
-2. Ensure the supporting folders (`StudentDetails/`, `TrainingImageLabel/`, `Attendance/`, `UI_Image/`, and the `.xml` Haar Cascade files) remain in the same directory as the `.exe`.
-3. Double-click **`attendance.exe`** to launch the application.
+[![Download Windows Executable](https://img.shields.io/badge/Download-Standalone%20.exe%20(Windows)-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/krunal-viradiya/AttendanceApp/releases/latest)
+
+1. Click the **Download Standalone .exe (Windows)** button above (or visit the **[Releases](https://github.com/krunal-viradiya/AttendanceApp/releases)** page) to download **`AttendanceApp.exe`**.
+2. Double-click **`AttendanceApp.exe`** directly—all required models, icons, and assets are bundled inside the single executable, and data folders will be created automatically on first run.
+3. *(Note: If Windows SmartScreen shows a warning for an unsigned executable, click **More info** -> **Run anyway**.)*
 
 ---
 
