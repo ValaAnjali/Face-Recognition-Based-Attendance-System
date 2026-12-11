@@ -123,7 +123,7 @@ AttendanceApp/
 
 Want to test the application immediately on Windows without installing Python, OpenCV, or any external resource folders?
 
-[![Download Windows Executable](https://img.shields.io/badge/Download-Standalone%20.exe%20(Windows)-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/krunal-viradiya/AttendanceApp/releases/latest)
+[![Download Windows Executable](https://img.shields.io/badge/Download-Standalone%20.exe%20(Windows)-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ValaAnjali/Face-Recognition-Based-Attendance-System/releases/tag/v1.0.0)
 
 1. Click the **Download Standalone .exe (Windows)** button above (or visit the **[Releases](https://github.com/krunal-viradiya/AttendanceApp/releases)** page) to download **`AttendanceApp.exe`**.
 2. Double-click **`AttendanceApp.exe`** directly—all required models, icons, and assets are bundled inside the single executable, and data folders will be created automatically on first run.
