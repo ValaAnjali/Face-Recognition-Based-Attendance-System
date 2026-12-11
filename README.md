@@ -74,7 +74,14 @@ AttendanceApp/
 │   ├── class_diagram.drawio
 │   ├── squence_diagram.drawio
 │   └── activity_diagram.drawio
-├── screenshots/                         # Application UI screenshots
+├── screenshot/                          # Application UI screenshots
+│   ├── 1.png
+│   ├── 3.png
+│   ├── 4.png
+│   ├── 6.png
+│   ├── 7.png
+│   ├── 8.png
+│   └── 11.png
 ├── docs/                                # Project PPT & report files
 └── dist/                                # Compiled standalone .exe release folder
 ```
